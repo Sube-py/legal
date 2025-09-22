@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Cookier Chrome Extension</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #f8f9fa;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #4285f4;
+            padding-bottom: 20px;
+        }
+        h1 {
+            color: #1a73e8;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            color: #5f6368;
+            font-size: 1.1em;
+        }
+        h2 {
+            color: #1a73e8;
+            margin-top: 30px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #dadce0;
+        }
+        h3 {
+            color: #202124;
+            margin-top: 25px;
+        }
+        .update-date {
+            text-align: right;
+            font-style: italic;
+            color: #5f6368;
+            margin-top: -15px;
+        }
+        .highlight-box {
+            background-color: #e8f0fe;
+            border-left: 4px solid #1a73e8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .contact {
+            background-color: #f1f8fe;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .warning {
+            color: #ea4335;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Privacy Policy for Cookier Chrome Extension</h1>
+        <p class="subtitle">Effective Date: October 15, 2023</p>
+    </header>
+
+    <div class="update-date">Last Updated: October 15, 2023</div>
+
+    <div class="highlight-box">
+        <strong>TL;DR:</strong> Cookier operates entirely locally on your device. We <strong>DO NOT</strong> collect, store, or transmit your cookies, tokens, or browsing data to any servers. Your data remains 100% private on your own computer.
+    </div>
+
+    <h2>1. Introduction</h2>
+    <p>Cookier ("the Extension") is a Chrome browser extension designed to help developers and testers manage authentication tokens/cookies across different environments (QA, staging, production, etc.). This Privacy Policy explains how we handle your information.</p>
+
+    <h2>2. Information We Do NOT Collect</h2>
+    <p>Cookier is designed with privacy as a core principle:</p>
+    <ul>
+        <li><strong>We do not collect</strong> your authentication tokens, cookies, or session data</li>
+        <li><strong>We do not collect</strong> your browsing history, URLs, or page content</li>
+        <li><strong>We do not collect</strong> personal information (names, emails, etc.)</li>
+        <li><strong>We do not collect</strong> usage analytics or telemetry data</li>
+        <li><strong>We do not have</strong> any servers to transmit data to</li>
+    </ul>
+
+    <h2>3. How Cookier Works</h2>
+    <p>The Extension operates entirely within your Chrome browser:</p>
+    <ul>
+        <li><strong>Local Storage:</strong> All tokens/cookies you save are stored exclusively in your browser's local storage using Chrome's <code>chrome.storage.local</code> API</li>
+        <li><strong>No External Communication:</strong> The Extension does not connect to any external servers or services</li>
+        <li><strong>Browser Permissions:</strong> We require "host permissions" only to manage cookies on domains you explicitly configure</li>
+    </ul>
+
+    <h2>4. Data Handling Practices</h2>
+    <h3>4.1 Cookie/Token Management</h3>
+    <ul>
+        <li>You manually configure which cookies/tokens to save for specific domains</li>
+        <li>Saved data is encrypted using Chrome's storage security mechanisms</li>
+        <li>When you activate a profile, Cookier only modifies cookies for the configured domains</li>
+    </ul>
+    
+    <h3>4.2 Security Measures</h3>
+    <ul>
+        <li>All operations occur locally in your browser</li>
+        <li>No sensitive data leaves your device</li>
+        <li>We follow the principle of least privilege - only accessing domains you explicitly configure</li>
+    </ul>
+    
+    <p class="warning">Important: While Cookier securely stores your tokens locally, we recommend never saving production credentials with high privileges.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>Cookier does not integrate with any third-party services, APIs, or analytics platforms.</p>
+
+    <h2>6. Your Rights and Choices</h2>
+    <p>You have full control over your data:</p>
+    <ul>
+        <li>View/Edit/Delete saved profiles directly in the extension UI</li>
+        <li>Completely remove all data by uninstalling the extension</li>
+        <li>Export your profiles for backup via the extension's export feature</li>
+    </ul>
+
+    <h2>7. Policy Changes</h2>
+    <p>Should this policy change in the future, we will:</p>
+    <ul>
+        <li>Update the "Last Updated" date at the top of this policy</li>
+        <li>Provide prominent notice within the extension for significant changes</li>
+    </ul>
+
+    <h2>8. Contact Us</h2>
+    <div class="contact">
+        <p>For any privacy-related questions or concerns:</p>
+        <p>Email: <a href="mailto:privacy@cookier.dev">z397503810@gmail.com</a></p>
+        <!-- <p>GitHub Issues: <a href="https://github.com/yourusername/cookier/issues" target="_blank">Submit a privacy question</a></p> -->
+    </div>
+</body>
+</html>
